@@ -308,6 +308,51 @@ main {
   margin-top: 0;
 }
 
+/* ---------- Update log ---------- */
+.update-log {
+  border-left-color: var(--line-strong);
+}
+
+.update-entry + .update-entry {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.update-version {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.update-date {
+  margin-left: 8px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.update-entry h4 {
+  margin: 18px 0 6px;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+.update-entry .feature-list {
+  margin: 0;
+}
+
+.bug-report {
+  margin: 24px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.bug-report a {
+  color: var(--accent);
+}
+
 .footer {
   text-align: center;
   font-size: 0.8rem;

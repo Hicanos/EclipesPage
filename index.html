@@ -107,6 +107,45 @@
           배경: AIPICT · 아이콘: CraftPix · 효과음/BGM: OpenTracks
         </p>
       </section>
+
+      <section class="card update-log" aria-labelledby="update-log-title">
+        <h2 id="update-log-title">업데이트 내역</h2>
+
+        <article class="update-entry">
+          <h3 class="update-version">v0.2.1 <span class="update-date">2026.12.07</span></h3>
+
+          <h4>UI</h4>
+          <ul class="feature-list">
+            <li><strong>로그 패널 추가</strong> — 대화 중 이전 대사와 선택한 선택지를 확인할 수 있습니다. (H 키로 열기/닫기)</li>
+            <li><strong>저장 확인창 추가</strong> — 저장 시 확인창이 나타나며, 실패하면 안내가 표시됩니다.</li>
+            <li><strong>지도 버튼 안내</strong> — 탐색할 수 없는 곳(집)에서는 지도 버튼이 깜빡여 이동을 안내합니다.</li>
+          </ul>
+
+          <h4>기능</h4>
+          <ul class="feature-list">
+            <li>'집'에서도 아이템을 버릴 수 있습니다.</li>
+            <li><strong>폐기 기능 추가</strong> — 버린 아이템을 완전히 삭제해 다시 줍지 않도록 할 수 있습니다.</li>
+          </ul>
+
+          <h4>밸런스</h4>
+          <ul class="feature-list">
+            <li>1회 탐색 시 획득 아이템 수 감소 (3~4개 → 1~3개)</li>
+            <li>구역 리셋에 필요한 턴 증가 (1턴 → 6턴)</li>
+            <li>신선 식품은 발견 시점과 무관하게 시간이 지날수록 신선도가 떨어지며, 다 상하면 구역에서 사라집니다.</li>
+          </ul>
+
+          <h4>그 외</h4>
+          <ul class="feature-list">
+            <li>군인의 아이템 압수 대상을 '무기'류로 한정했습니다. (장착 중인 무기 포함, 무기가 없으면 그냥 지나갑니다)</li>
+            <li>집에서 탐색 시 안내 문구를 변경했습니다.</li>
+          </ul>
+        </article>
+
+        <p class="bug-report">
+          버그 발생 시 <a href="mailto:blackteajellygames@gmail.com">blackteajellygames@gmail.com</a>으로
+          스크린샷과 함께 내용을 보내 주시면 게임 개발에 큰 도움이 됩니다!
+        </p>
+      </section>
     </main>
 
     <footer class="footer">© Eternal Eclipse · 홍차젤리게임즈</footer>
@@ -114,7 +153,7 @@
     <script>
       /* 외부 링크 설정 — URL만 채우면 해당 버튼이 자동으로 활성화된다. */
       const SITE_LINKS = {
-        pcDownload: './Downloads/Eclipse_v0_2_0_20261127_0107.zip', // PC 빌드 v0.2.0
+        pcDownload: './Downloads/Eclipse_v0_2_1_20261207_1804.zip', // PC 빌드 v0.2.1
         survey: 'https://forms.gle/2nF6csZobTWPWqJKA', // 클로즈 알파 테스트 설문
       };
 
