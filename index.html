@@ -112,6 +112,40 @@
         <h2 id="update-log-title">업데이트 내역</h2>
 
         <article class="update-entry">
+          <h3 class="update-version">v0.2.2 <span class="update-date">2026.12.12</span></h3>
+
+          <h4>UI</h4>
+          <ul class="feature-list">
+            <li><strong>소지품 정렬 메뉴 추가</strong> — 이름순·신선도·내구도·분류·획득 순과 오름차순/내림차순을 고를 수 있으며, 설정은 다음에 열어도 유지됩니다.</li>
+            <li><strong>소지품 세부 분류 추가</strong> — 분류 탭 아래에서 도구·무기·의복, 음식·음료·치료 등으로 더 좁혀 볼 수 있습니다.</li>
+            <li>격자형 보기를 제거하고, 내용을 확인하기 쉬운 목록형 보기로 통일했습니다.</li>
+            <li>스크롤바를 게임 UI에 맞는 디자인으로 변경했습니다.</li>
+            <li>닫기(×) 버튼의 누를 수 있는 범위를 넓히고, 마우스를 올리면 강조되도록 했습니다.</li>
+          </ul>
+
+          <h4>기능</h4>
+          <ul class="feature-list">
+            <li><strong>집을 오래 비우면 지쳐 갑니다</strong> — 집에 들르지 않고 2일이 지나면 턴 종료마다 체력·정신력·기력이 줄어들며, 오래 비울수록 더 많이 줄어듭니다. 화면 왼쪽 위에 집을 비운 기간과 상태가 표시되고, 지도 버튼과 지도의 집이 빨갛게 안내합니다.</li>
+            <li><strong>귀가 시 정비</strong> — 지친 채로 집에 돌아오면 잠시 정비하거나, 너무 지쳤다면 그대로 잠들어 시간이 흐릅니다. 이때 기력과 체력이 일부 회복됩니다.</li>
+            <li><strong>조사 완료 안내</strong> — 구역에서 찾을 수 있는 물건을 모두 찾으면 안내 문구가 나옵니다. 구역이 다시 채워지면 다시 탐색할 수 있습니다.</li>
+            <li>대화 중에는 버튼이 아닌 곳이면 화면 어디를 눌러도 다음 대사로 넘어갑니다.</li>
+          </ul>
+
+          <h4>밸런스</h4>
+          <ul class="feature-list">
+            <li>
+              구역별 등장 인물 증가 — 같은 부류의 사람도 한 명 한 명 따로 기억됩니다.
+              <ul>
+                <li>거주구역: 민간인 3 · 강도 2</li>
+                <li>학교: 군인 3 · 민간인 2</li>
+                <li>병원: 강도 3 · 사교도 4 · 군인 2</li>
+                <li>마트: 강도 3 · 민간인 2 · 군인 1</li>
+              </ul>
+            </li>
+          </ul>
+        </article>
+
+        <article class="update-entry">
           <h3 class="update-version">v0.2.1 <span class="update-date">2026.12.07</span></h3>
 
           <h4>UI</h4>
@@ -153,7 +187,7 @@
     <script>
       /* 외부 링크 설정 — URL만 채우면 해당 버튼이 자동으로 활성화된다. */
       const SITE_LINKS = {
-        pcDownload: './Downloads/Eclipse_v0_2_1_20261207_1804.zip', // PC 빌드 v0.2.1
+        pcDownload: './Downloads/Eclipse_v0_2_2_20261212_0349.zip', // PC 빌드 v0.2.2
         survey: 'https://forms.gle/2nF6csZobTWPWqJKA', // 클로즈 알파 테스트 설문
       };
 

@@ -342,6 +342,23 @@ main {
   margin: 0;
 }
 
+.update-entry .feature-list ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding-left: 0;
+}
+
+.update-entry .feature-list li li {
+  margin-bottom: 4px;
+}
+
+.update-entry .feature-list li li::before {
+  content: "–";
+  font-size: 0.85rem;
+  top: 0;
+  color: var(--muted);
+}
+
 .bug-report {
   margin: 24px 0 0;
   padding-top: 16px;
